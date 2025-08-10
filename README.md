@@ -1,2 +1,2 @@
 # SmartCongtractForFundTracker
-A smart contract working on solitdity ethereum for fund tracker
+A smart contract working on solidity ethereum for fund tracker.
